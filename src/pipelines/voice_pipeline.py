@@ -13,7 +13,7 @@ def get_voice_embedding(audio_bytes):
         encoder =load_voice_encoder()
 
         audio, sr = librosa.load(io.BytesIO(audio_bytes), sr=16000)
-        wav = Preprocess_wav(audio)
+        wav = preprocess_wav(audio)
         embedding = encoder.embed_utterance(wav)
         return embedding.tolist()
     except Exception as e:
