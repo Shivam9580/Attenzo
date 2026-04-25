@@ -81,7 +81,7 @@ def teacher_tab_manage_subjects():
         st.header('Manage Subjects', width='stretch')
 
     with col2:
-        if st.button('Create New Subjects', width='stretch'):
+        if st.button('Create New Subject', width='stretch'):
             create_subject_dialog(teacher_id)
 
     # list all subjects
