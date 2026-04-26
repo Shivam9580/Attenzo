@@ -4,7 +4,7 @@ def style_background_home():
     st.markdown("""
         <style>
                 .stApp {
-                    background: #5865F2 !important;
+                    background: #303030 !important;
                 }
 
                 .stApp div[data-testid="stColumn"]{
